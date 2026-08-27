@@ -1,3 +1,4 @@
-Welcome to the NSSA.322.01-L1---Systems-Administration-II wiki!
+Welcome to group 1's NSSA.322 Systems-Administration-II wiki!
 
+Lab Page List:\
 [[Lab 1]]
